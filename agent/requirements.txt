@@ -1,0 +1,12 @@
+crawl4ai>=0.3.0
+google-cloud-pubsub>=2.18.0
+google-cloud-storage>=2.10.0
+cloud-sql-python-connector>=1.13.0
+pg8000>=1.30.0
+httpx>=0.25.0
+python-dotenv>=1.0.0
+# YouTube Transcription Stack
+yt-dlp>=2024.0.0
+youtube-transcript-api>=0.6.2
+faster-whisper>=1.0.0
+
